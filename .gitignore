@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+*.egg-info/
+
+# Données locales (jamais versionnées)
+data/*.db
+data/*.sqlite3
+data/backups/*
+!data/.gitkeep
+!data/backups/.gitkeep
+
+# Build / packaging (flet pack)
+build/*
+!build/.gitkeep
+dist/
+*.spec
+
+# Environnement / secrets
+.env
+
+# Éditeurs / OS
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
