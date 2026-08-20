@@ -1,0 +1,9 @@
+[project]
+name = "boutique"
+version = "0.1.0"
+description = "Logiciel de gestion de boutique d'alimentation"
+requires-python = ">=3.11"
+dependencies = [
+    "flet>=0.24,<0.28",
+    "flet-desktop>=0.24,<0.28",
+]
